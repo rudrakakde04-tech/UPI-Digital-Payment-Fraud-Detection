@@ -34,7 +34,7 @@ Fraudulent transactions represent a tiny fraction of digital payment volume, mak
 ## Key Visualizations
 
 ### Fraud Rate by Transaction Type
-![Fraud Rate by Transaction Type](images/fraud_by_type.png)
+![Fraud Rate by Transaction Type](images/Fraud_Rate_(%)_by_Transaction_Type.png)
 
 ### Transaction Amount Distribution (Log Scale)
 ![Transaction Amount Distribution](images/amount_by_fraud.png)
