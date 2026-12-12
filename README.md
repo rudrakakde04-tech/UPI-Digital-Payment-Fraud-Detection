@@ -34,13 +34,13 @@ Fraudulent transactions represent a tiny fraction of digital payment volume, mak
 ## Key Visualizations
 
 ### Fraud Rate by Transaction Type
-![Fraud Rate by Transaction Type](images/Fraud_Rate_(%)_by_Transaction_Type.png)
+![Fraud Rate by Transaction Type](images/Fraud%20Rate%20(%)%20by%20Transaction%20Type.png)
 
 ### Transaction Amount Distribution (Log Scale)
-![Transaction Amount Distribution](images/amount_by_fraud.png)
+![Transaction Amount Distribution](images/Transaction%20Amount%20Distribution.png)
 
 ### Precision-Recall Curve
-![Precision-Recall Curve](images/precision_recall_curve.png)
+![Precision-Recall Curve](images/Precision-Recall%20Curve%20-%20histgradientboosting.png)
 
 ## Threshold Trade-Off & Error Analysis
 - **Precision vs. Recall:** Lowering the probability threshold increases **recall** (catching more fraud) while increasing **flagged transactions** and **false positives** (customer friction); raising the threshold tightens **precision** at the risk of missing edge-case frauds.
